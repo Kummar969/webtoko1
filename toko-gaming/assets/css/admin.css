@@ -1,0 +1,127 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #007bff, #6a11cb);
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.admin-container {
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.admin-table th, .admin-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.admin-table th {
+  background: #3498db;
+  color: white;
+}
+
+
+.btn-add { background: #27ae60; }
+.btn-orders { background: #b811b8; }
+.btn-edit { background: #2980b9; }
+.btn-delete { background: #e74c3c; }
+.btn-save { background: #27ae60; }
+.btn-cancel { background: gray; }
+.btn-logout { background: #e67e22; }
+
+.btn-add:hover, .btn-orders:hover, .btn-edit:hover, .btn-delete:hover,
+.btn-save:hover, .btn-cancel:hover, .btn-logout:hover {
+  opacity: 0.8;
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="number"],
+form textarea,
+form input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* button, .btn-save {
+    margin-top: 15px;
+    cursor: pointer;
+} */
+/* Tombol umum */
+.btn-add, .btn-orders, .btn-edit, .btn-delete, .btn-save, .btn-cancel, .btn-logout, .btn-monitor {
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    display: inline-block; /* penting agar margin bisa berfungsi */
+}
+
+/* Warna tombol */
+.btn-add { background: #27ae60; }
+.btn-edit { background: #2980b9; margin-right: 8px; }  /* ✅ jarak kanan 8px */
+.btn-delete { background: #e74c3c; }
+.btn-save { background: #27ae60; }
+.btn-cancel { background: gray; }
+.btn-logout { background: #e67e22; }
+.btn-monitor { background-color: #17a2b8; }   /* Cyan */
+
+/* Hover efek */
+.btn-add:hover, .btn-edit:hover, .btn-delete:hover,
+.btn-save:hover, .btn-cancel:hover, .btn-logout:hover,
+.btn-monitor:hover {
+    opacity: 0.8;
+} 
+/* Kolom aksi tetap dalam format tabel normal */
+.admin-table td:last-child {
+  text-align: center;
+  white-space: nowrap; /* Biar tombol tidak turun ke bawah */
+}
+
+/* Tombol di dalam kolom aksi tetap sejajar & berjarak */
+.admin-table td:last-child a {
+  display: inline-block;
+  margin: 0 5px; /* ✅ memberi jarak antar tombol tanpa merusak garis tabel */
+  vertical-align: middle;
+}
+.admin-table td a.btn-edit {
+  margin: 0 5px;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+}

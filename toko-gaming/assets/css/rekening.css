@@ -1,0 +1,95 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9fafc;
+  margin: 0;
+  padding: 0;
+}
+
+.rekening-container {
+  max-width: 900px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.rekening-container h1 {
+  font-size: 2.2em;
+  color: #222;
+}
+
+.rekening-container h1 span {
+  color: #007bff;
+}
+
+.desc {
+  color: #555;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.bank-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.bank-card {
+  background: #f1f4f9;
+  border-radius: 15px;
+  width: 250px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.bank-card:hover {
+  transform: translateY(-5px);
+}
+
+.bank-card img {
+  width: 80px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.bank-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.bank-card p {
+  color: #555;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.note {
+  background: #e7f1ff;
+  border-left: 5px solid #007bff;
+  padding: 15px;
+  margin-top: 30px;
+  border-radius: 10px;
+  color: #333;
+  text-align: left;
+}
+
+.btn-back {
+  display: inline-block;
+  margin-top: 30px;
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-back:hover {
+  background: #0056b3;
+}

@@ -1,0 +1,142 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 20px;
+}
+
+.cart-container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.empty-cart {
+  text-align: center;
+  color: gray;
+  font-size: 18px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.cart-table th, .cart-table td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.cart-table img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.quantity-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-qty {
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #3498db;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-qty:hover {
+  background-color: #2980b9;
+}
+
+.qty {
+  min-width: 25px;
+  font-weight: bold;
+}
+
+.btn-remove {
+  background-color: #e74c3c;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-remove:hover {
+  background-color: #c0392b;
+}
+
+.total {
+  text-align: right;
+  margin-top: 20px;
+  color: #2c3e50;
+}
+
+.checkout-links {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.btn-checkout, .btn-back {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.btn-checkout {
+  background-color: #27ae60;
+}
+
+.btn-checkout:hover {
+  background-color: #219150;
+}
+
+.btn-back {
+  background-color: #95a5a6;
+}
+
+.btn-back:hover {
+  background-color: #7f8c8d;
+}
+
+/* 📱 Responsif */
+@media (max-width: 600px) {
+  .cart-table th, .cart-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .quantity-cell {
+    gap: 4px;
+  }
+
+  .btn-qty {
+    padding: 4px 8px;
+  }
+}
+
+.title_cart_publik{
+    font-weight: bold;
+}
